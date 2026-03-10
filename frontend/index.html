@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Academy - Login</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="auth-container glass-card">
+        <h1 class="brand-title">Skill<span>Academy</span></h1>
+
+        <div class="toggle-container">
+            <button class="toggle-btn active" id="show-login">Login</button>
+            <button class="toggle-btn" id="show-register">Register</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="login-form" class="auth-form active-form">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Enter your credentials to access your account.</p>
+            <div class="input-group">
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" required placeholder="name@example.com">
+            </div>
+            <div class="input-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" required placeholder="••••••••">
+            </div>
+            <button type="submit" class="primary-btn">Sign In</button>
+            <div id="login-error" class="error-msg"></div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" class="auth-form hidden-form">
+            <h2>Create Account</h2>
+            <p class="subtitle">Join our community of learners and educators.</p>
+            <div class="input-group">
+                <label for="reg-name">Full Name</label>
+                <input type="text" id="reg-name" required placeholder="John Doe">
+            </div>
+            <div class="input-group">
+                <label for="reg-email">Email</label>
+                <input type="email" id="reg-email" required placeholder="name@example.com">
+            </div>
+            <div class="input-group">
+                <label for="reg-password">Password</label>
+                <input type="password" id="reg-password" required placeholder="••••••••">
+            </div>
+            <div class="input-group">
+                <label for="reg-role">I am a...</label>
+                <select id="reg-role" required>
+                    <option value="student">Student</option>
+                    <option value="instructor">Instructor</option>
+                </select>
+            </div>
+            <button type="submit" class="primary-btn">Sign Up</button>
+            <div id="reg-error" class="error-msg"></div>
+        </form>
+    </div>
+
+    <script src="js/api-v4.js"></script>
+    <script src="js/auth.js?v=3"></script>
+</body>
+
+</html>
